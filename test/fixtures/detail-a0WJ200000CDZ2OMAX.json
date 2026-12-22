@@ -1,0 +1,35 @@
+{
+ "result": [
+  {
+   "id": "a0WJ200000CDZ2OMAX",
+   "name": "S-00009181",
+   "title": "令和8年度　建築GX・DX推進事業",
+   "subsidy_catch_phrase": null,
+   "detail": "<p><strong style=\"color: rgb(0, 111, 173);\">■ 概要</strong></p><p class=\"ql-indent-1\">本補助事業は、建築物ライフサイクルカーボン評価（LCCO₂評価）の実施によるLCCO₂削減の推進（GX）と、建築業界全体の生産性向上（DX）を一体的に支援し、これらの取組を加速させることを目的としています。</p><p class=\"ql-indent-1\">一定の要件を満たす建築物を整備するプロジェクトにおいて、</p><p class=\"ql-indent-1\">・複数の事業者が連携して建築BIMデータの作成等を行う場合の設計費及び建設工事費の一部</p><p class=\"ql-indent-1\">・建築物のLCCO₂評価を行う場合のLCCO₂評価実施費用</p><p class=\"ql-indent-1\">について、国が民間事業者等に対して補助を行います。</p><p class=\"ql-indent-1\">本事業は、大規模プロジェクトに限らず、小規模プロジェクトや改修プロジェクトも対象としており、中小事業者でも活用しやすい制度となっています。また、LCCO₂評価については、設計事務所や建設会社に加え、発注者が主体となって実施する場合も支援の対象としています。</p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■ 問合せ先 </strong></p><p class=\"ql-indent-1\">建築GX・DX推進事業実施支援室</p><p class=\"ql-indent-1\"><span style=\"font-size: 14px; color: rgb(0, 0, 0);\">TEL ：　03-6803-6766</span></p><p class=\"ql-indent-1\"><span style=\"font-size: 14px; color: rgb(0, 0, 0);\">受付 ：　月～金曜日（祝日、年末年始を除く）　10:00～17:00（12:00～13:00除く）</span></p><p class=\"ql-indent-1\"><a href=\"https://gxdx.jp/\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(4, 105, 193);\">https://gxdx.jp/</a></p><p class=\"ql-indent-1\"><span style=\"font-size: 14px; color: rgb(0, 0, 0);\">※マニュアルや様式については上記ホームページを参照ください</span></p><p class=\"ql-indent-1\"><strong style=\"font-size: 14px; color: rgb(255, 0, 0);\">補助上限額については建築GX・DX推進事業 募集要領をご確認ください。</strong></p>",
+   "use_purpose": "設備整備・IT導入をしたい / エコ・SDGs活動支援がほしい",
+   "industry": "建設業",
+   "target_number_of_employees": "従業員数の制約なし",
+   "subsidy_rate": null,
+   "subsidy_max_limit": 0,
+   "request_reception_presence": "有",
+   "is_enable_multiple_request": true,
+   "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDZ2OMAX",
+   "granttype": null,
+   "application_guidelines": [],
+   "outline_of_grant": [],
+   "application_form": [],
+   "workflow": [
+    {
+     "id": "a0XJ2000006pD4PMAU",
+     "target_area_search": "全国",
+     "target_area_detail": null,
+     "fiscal_year_round": null,
+     "acceptance_start_datetime": "2026-07-01T01:00Z",
+     "acceptance_end_datetime": "2026-12-31T14:59Z",
+     "project_end_deadline": "2027-02-28T14:59Z"
+    }
+   ],
+   "institution_name": "住宅・建築物カーボンニュートラル総合推進事業"
+  }
+ ]
+}

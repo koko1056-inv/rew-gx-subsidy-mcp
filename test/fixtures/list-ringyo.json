@@ -1,0 +1,153 @@
+{
+ "metadata": {
+  "type": "https://developers.digital.go.jp/documents/jgrants/api/",
+  "resultset": {
+   "count": 13
+  }
+ },
+ "result": [
+  {
+   "acceptance_end_datetime": "2027-01-31T14:59:00.000Z",
+   "acceptance_start_datetime": "2026-09-30T15:00:00.000Z",
+   "id": "a0WJ200000CDeRiMAL",
+   "institution_name": null,
+   "name": "S-00009769",
+   "subsidy_max_limit": 1000000,
+   "target_area_search": "全国",
+   "target_number_of_employees": "300名以下",
+   "title": "令和8年度_受動喫煙防止対策助成金"
+  },
+  {
+   "acceptance_end_datetime": "2026-08-19T08:00:00.000Z",
+   "acceptance_start_datetime": "2026-07-14T00:00:00.000Z",
+   "id": "a0WJ200000CDYirMAH",
+   "institution_name": null,
+   "name": "S-00008990",
+   "subsidy_max_limit": 2000000,
+   "target_area_search": "北海道",
+   "target_number_of_employees": "従業員数の制約なし",
+   "title": "2026年度「地域課題解決型起業支援事業」（2次募集）"
+  },
+  {
+   "acceptance_end_datetime": "2026-12-28T15:00:00.000Z",
+   "acceptance_start_datetime": "2026-03-31T23:30:00.000Z",
+   "id": "a0WJ200000CDYZ7MAP",
+   "institution_name": null,
+   "name": "S-00008832",
+   "subsidy_max_limit": 500000,
+   "target_area_search": "福岡県",
+   "target_number_of_employees": "従業員数の制約なし",
+   "title": "【久留米市】中小企業止水板等設置事業費補助金（令和8年度）"
+  },
+  {
+   "acceptance_end_datetime": "2027-03-31T14:45:00.000Z",
+   "acceptance_start_datetime": "2026-03-30T00:00:00.000Z",
+   "id": "a0WJ200000CDXqMMAX",
+   "institution_name": null,
+   "name": "S-00008256",
+   "subsidy_max_limit": 200000,
+   "target_area_search": "埼玉県",
+   "target_number_of_employees": "300名以下",
+   "title": "深谷市起業家支援事業補助金"
+  },
+  {
+   "acceptance_end_datetime": "2026-03-31T03:00:00.000Z",
+   "acceptance_start_datetime": "2023-03-09T00:00:00.000Z",
+   "id": "a0WJ200000CDVjLMAX",
+   "institution_name": null,
+   "name": "S-00007415",
+   "subsidy_max_limit": 50000000,
+   "target_area_search": "東京都",
+   "target_number_of_employees": "従業員数の制約なし",
+   "title": "木材加工流通施設等の整備支援事業費補助金"
+  },
+  {
+   "acceptance_end_datetime": "2025-12-26T08:15:00.000Z",
+   "acceptance_start_datetime": "2025-03-31T23:30:00.000Z",
+   "id": "a0WJ200000CDLLFMA5",
+   "institution_name": null,
+   "name": "S-00006377",
+   "subsidy_max_limit": 500000,
+   "target_area_search": "福岡県",
+   "target_number_of_employees": "従業員数の制約なし",
+   "title": "【久留米市】中小企業止水板等設置事業費補助金（令和7年度）"
+  },
+  {
+   "acceptance_end_datetime": "2026-01-31T14:59:00.000Z",
+   "acceptance_start_datetime": "2025-06-05T15:00:00.000Z",
+   "id": "a0WJ2000000r0jqMAA",
+   "institution_name": null,
+   "name": "S-00005097",
+   "subsidy_max_limit": 1000000,
+   "target_area_search": "全国",
+   "target_number_of_employees": "300名以下",
+   "title": "令和７年度_受動喫煙防止対策助成金"
+  },
+  {
+   "acceptance_end_datetime": "2024-12-27T08:15:00.000Z",
+   "acceptance_start_datetime": "2024-03-31T23:30:00.000Z",
+   "id": "a0W5h00000UdcKnEAJ",
+   "institution_name": null,
+   "name": "S-00004545",
+   "subsidy_max_limit": 500000,
+   "target_area_search": "福岡県",
+   "target_number_of_employees": "従業員数の制約なし",
+   "title": "【久留米市】中小企業止水板等設置事業費補助金（令和6年度）"
+  },
+  {
+   "acceptance_end_datetime": "2024-01-31T08:15:00.000Z",
+   "acceptance_start_datetime": "2023-04-02T23:30:00.000Z",
+   "id": "a0W2x000007CuBVEA0",
+   "institution_name": null,
+   "name": "S-00003280",
+   "subsidy_max_limit": 500000,
+   "target_area_search": "福岡県",
+   "target_number_of_employees": "従業員数の制約なし",
+   "title": "【久留米市】中小企業止水板等設置事業費補助金（令和5年度）"
+  },
+  {
+   "acceptance_end_datetime": "2022-12-28T08:15:00.000Z",
+   "acceptance_start_datetime": "2022-10-14T03:00:00.000Z",
+   "id": "a0W2x000007ChDSEA0",
+   "institution_name": null,
+   "name": "S-00002575",
+   "subsidy_max_limit": 0,
+   "target_area_search": "東京都",
+   "target_number_of_employees": "従業員数の制約なし",
+   "title": "令和4年度林業機械化促進事業"
+  },
+  {
+   "acceptance_end_datetime": "2020-11-06T08:15:00.000Z",
+   "acceptance_start_datetime": "2020-03-31T23:30:00.000Z",
+   "id": "a0W2x000003QX9yEAG",
+   "institution_name": null,
+   "name": "S-00000816",
+   "subsidy_max_limit": 2500000,
+   "target_area_search": "東京都",
+   "target_number_of_employees": "従業員数の制約なし",
+   "title": "【東京都】多様な林業経営モデル創出事業費補助金"
+  },
+  {
+   "acceptance_end_datetime": "2021-12-24T08:15:00.000Z",
+   "acceptance_start_datetime": "2021-04-26T03:00:00.000Z",
+   "id": "a0W2x000003QVkTEAW",
+   "institution_name": null,
+   "name": "S-00000150",
+   "subsidy_max_limit": 2500000,
+   "target_area_search": "東京都",
+   "target_number_of_employees": "従業員数の制約なし",
+   "title": "令和３年度林業労働力総合対策事業(事業経費助成)"
+  },
+  {
+   "acceptance_end_datetime": "2021-12-28T08:15:00.000Z",
+   "acceptance_start_datetime": "2021-04-26T23:30:00.000Z",
+   "id": "a0W2x000003QVkOEAW",
+   "institution_name": null,
+   "name": "S-00000149",
+   "subsidy_max_limit": 3600000,
+   "target_area_search": "東京都",
+   "target_number_of_employees": "従業員数の制約なし",
+   "title": "令和３年度林業労働力総合対策事業(事務所賃料等助成)"
+  }
+ ]
+}
