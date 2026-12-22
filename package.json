@@ -1,0 +1,25 @@
+{
+  "name": "rew-gx-subsidy-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ReW専用 林業・木材・GX・サステナビリティ特化 補助金検索＆適合判定 Remote MCP サーバー (Cloudflare Workers)",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "build": "wrangler deploy --dry-run --outdir dist",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.176.2"
+  }
+}

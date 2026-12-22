@@ -1,0 +1,17 @@
+name = "rew-gx-subsidy-mcp"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+# 公開してよい非秘密の設定のみここに書く。
+# MCP_AUTH_TOKEN は `npx wrangler secret put MCP_AUTH_TOKEN` で設定する（ここには書かない）。
+# REW_PROFILE_JSON も社内情報を含むなら secret として設定するのがおすすめ。
+[vars]
+CACHE_TTL_SECONDS = "10800"   # 検索結果キャッシュ（3時間）
+DETAIL_CACHE_TTL_SECONDS = "21600" # 詳細キャッシュ（6時間）
+
+# --- 任意: Workers KV キャッシュ（無くても Cache API で動く） ---
+# npx wrangler kv namespace create SUBSIDY_CACHE で作成し、出力された id を設定してコメントを外す。
+# [[kv_namespaces]]
+# binding = "SUBSIDY_CACHE"
+# id = "<your-kv-namespace-id>"
